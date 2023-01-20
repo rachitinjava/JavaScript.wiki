@@ -10,3 +10,6 @@ reject(error);
 resolve(someid);
 
 }
+
+How to handle promise error?
+By using catch
