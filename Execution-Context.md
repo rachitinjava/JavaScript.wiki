@@ -15,3 +15,11 @@ Every function will be executed in separate thread of execution.
 square(n) -> n is argument; where as at the implementation side it is the parameter.
 
 once program is done, global execution context is deleted.
+
+what's is a call stack?
+at the bottom of the stack we have a global execution context.
+
+Call stack maintains the order of execution of the execution contexts.
+
+
+
