@@ -15,4 +15,12 @@ z();`
 
 Here, function y with its lexical environment is returned.
 
- 
+Uses of closures:
+- Module Design Pattern
+- Currying
+- Functions like once
+- memoize
+- maintaining state in async world
+- setTimeouts
+- Iterators
+- and many more...
