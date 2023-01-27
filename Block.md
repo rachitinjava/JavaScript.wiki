@@ -25,4 +25,13 @@ console.log(b); //200 --  blocked scope
 }
 console.log(b); //20 -- script scope
 
+Illegal Shadowing:
+let a = 10;
+{
+var a = 100; //not permitted
+}
 
+
+each block has its own lexical scope
+
+Rules that is applicable to function is also applicable to arrow function.
